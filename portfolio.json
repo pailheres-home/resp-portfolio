@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30 17:05:36 EST",
+  "lastUpdated": "2026-12-31 10:42:13 EST",
   "accounts": [
     {
       "name": "Main",
@@ -11,13 +11,13 @@
           "displayName": "APPLE INC CDR C$HDG",
           "shares": 15.0,
           "avgCost": 36.99,
-          "currentPrice": 47.48,
-          "change": -0.52,
-          "changePercent": -1.08,
-          "marketValue": 712.2,
+          "currentPrice": 47.19,
+          "change": -0.29,
+          "changePercent": -0.61,
+          "marketValue": 707.85,
           "costBasis": 554.85,
-          "gainLoss": 157.35,
-          "gainLossPercent": 28.36
+          "gainLoss": 153.0,
+          "gainLossPercent": 27.58
         },
         {
           "symbol": "AMZN.TO",
@@ -25,13 +25,13 @@
           "displayName": "AMAZON.COM INC CDR C$HDG",
           "shares": 10.0,
           "avgCost": 26.67,
-          "currentPrice": 30.82,
-          "change": -0.23,
-          "changePercent": -0.74,
-          "marketValue": 308.2,
+          "currentPrice": 30.5,
+          "change": -0.32,
+          "changePercent": -1.04,
+          "marketValue": 305.0,
           "costBasis": 266.7,
-          "gainLoss": 41.5,
-          "gainLossPercent": 15.56
+          "gainLoss": 38.3,
+          "gainLossPercent": 14.36
         },
         {
           "symbol": "ASML.TO",
@@ -39,13 +39,13 @@
           "displayName": "ASML HOLDING NV CDR C$HDG",
           "shares": 20.0,
           "avgCost": 31.16,
-          "currentPrice": 41.83,
-          "change": -0.17,
-          "changePercent": -0.4,
-          "marketValue": 836.6,
+          "currentPrice": 41.15,
+          "change": -0.68,
+          "changePercent": -1.63,
+          "marketValue": 823.0,
           "costBasis": 623.2,
-          "gainLoss": 213.4,
-          "gainLossPercent": 34.24
+          "gainLoss": 199.8,
+          "gainLossPercent": 32.06
         },
         {
           "symbol": "AYA.TO",
@@ -53,13 +53,13 @@
           "displayName": "AYA OR & ARGENT INC",
           "shares": 30.0,
           "avgCost": 16.93,
-          "currentPrice": 29.95,
-          "change": -0.89,
-          "changePercent": -2.89,
-          "marketValue": 898.5,
+          "currentPrice": 31.22,
+          "change": 1.27,
+          "changePercent": 4.24,
+          "marketValue": 936.6,
           "costBasis": 507.9,
-          "gainLoss": 390.6,
-          "gainLossPercent": 76.9
+          "gainLoss": 428.7,
+          "gainLossPercent": 84.41
         },
         {
           "symbol": "GIGA.V",
@@ -67,13 +67,13 @@
           "displayName": "GIGA METALS CORP",
           "shares": 2000.0,
           "avgCost": 0.135,
-          "currentPrice": 0.035,
-          "change": -0.005,
-          "changePercent": -12.5,
-          "marketValue": 70.0,
+          "currentPrice": 0.04,
+          "change": 0.005,
+          "changePercent": 14.29,
+          "marketValue": 80.0,
           "costBasis": 270.0,
-          "gainLoss": -200.0,
-          "gainLossPercent": -74.07
+          "gainLoss": -190.0,
+          "gainLossPercent": -70.37
         },
         {
           "symbol": "GOOG.TO",
@@ -81,13 +81,13 @@
           "displayName": "ALPHABET INC CDR C$HDG",
           "shares": 20.0,
           "avgCost": 50.89,
-          "currentPrice": 44.01,
-          "change": -0.55,
-          "changePercent": -1.23,
-          "marketValue": 880.2,
+          "currentPrice": 43.65,
+          "change": -0.36,
+          "changePercent": -0.82,
+          "marketValue": 873.0,
           "costBasis": 1017.8,
-          "gainLoss": -137.6,
-          "gainLossPercent": -13.52
+          "gainLoss": -144.8,
+          "gainLossPercent": -14.23
         },
         {
           "symbol": "MA.TO",
@@ -95,13 +95,13 @@
           "displayName": "MASTERCARD CL-A CDR C$HDG",
           "shares": 10.0,
           "avgCost": 34.38,
-          "currentPrice": 40.46,
-          "change": -0.48,
-          "changePercent": -1.17,
-          "marketValue": 404.6,
+          "currentPrice": 40.0,
+          "change": -0.46,
+          "changePercent": -1.14,
+          "marketValue": 400.0,
           "costBasis": 343.8,
-          "gainLoss": 60.8,
-          "gainLossPercent": 17.68
+          "gainLoss": 56.2,
+          "gainLossPercent": 16.35
         },
         {
           "symbol": "NGPE.TO",
@@ -110,8 +110,8 @@
           "shares": 20.0,
           "avgCost": 59.7405,
           "currentPrice": 45.7,
-          "change": -0.3896,
-          "changePercent": -0.85,
+          "change": 0.19,
+          "changePercent": 0.42,
           "marketValue": 914.0,
           "costBasis": 1194.81,
           "gainLoss": -280.81,
@@ -123,13 +123,13 @@
           "displayName": "NVIDIA CORP CDR C$HDG",
           "shares": 20.0,
           "avgCost": 39.83,
-          "currentPrice": 30.28,
-          "change": -0.74,
-          "changePercent": -2.39,
-          "marketValue": 605.6,
+          "currentPrice": 29.9,
+          "change": -0.38,
+          "changePercent": -1.25,
+          "marketValue": 598.0,
           "costBasis": 796.6,
-          "gainLoss": -191.0,
-          "gainLossPercent": -23.98
+          "gainLoss": -198.6,
+          "gainLossPercent": -24.93
         },
         {
           "symbol": "SPCX",
@@ -138,13 +138,13 @@
           "shares": 2.0,
           "avgCost": 244.185,
           "currency": "USD",
-          "currentPrice": 217.6967,
-          "change": -5.0459,
-          "changePercent": -2.27,
-          "marketValue": 435.39,
+          "currentPrice": 216.1657,
+          "change": -1.688,
+          "changePercent": -0.77,
+          "marketValue": 432.33,
           "costBasis": 488.37,
-          "gainLoss": -52.98,
-          "gainLossPercent": -10.85
+          "gainLoss": -56.04,
+          "gainLossPercent": -11.47
         },
         {
           "symbol": "SURG.V",
@@ -152,13 +152,13 @@
           "displayName": "SURGE COPPER CORP",
           "shares": 500.0,
           "avgCost": 0.57,
-          "currentPrice": 0.24,
-          "change": -0.005,
-          "changePercent": -2.04,
-          "marketValue": 120.0,
+          "currentPrice": 0.285,
+          "change": 0.045,
+          "changePercent": 18.75,
+          "marketValue": 142.5,
           "costBasis": 285.0,
-          "gainLoss": -165.0,
-          "gainLossPercent": -57.89
+          "gainLoss": -142.5,
+          "gainLossPercent": -50.0
         },
         {
           "symbol": "TPE.TO",
@@ -166,13 +166,13 @@
           "displayName": "TD INTL EQTY INDX     ETF",
           "shares": 60.0,
           "avgCost": 25.2548,
-          "currentPrice": 29.96,
-          "change": -0.01,
-          "changePercent": -0.03,
-          "marketValue": 1797.6,
+          "currentPrice": 29.61,
+          "change": -0.1507,
+          "changePercent": -0.51,
+          "marketValue": 1776.6,
           "costBasis": 1515.29,
-          "gainLoss": 282.31,
-          "gainLossPercent": 18.63
+          "gainLoss": 261.31,
+          "gainLossPercent": 17.24
         },
         {
           "symbol": "TPU.TO",
@@ -180,13 +180,13 @@
           "displayName": "TD US EQUITY INDEX ETF",
           "shares": 70.0,
           "avgCost": 46.997,
-          "currentPrice": 60.44,
-          "change": -0.47,
-          "changePercent": -0.77,
-          "marketValue": 4230.8,
+          "currentPrice": 59.7,
+          "change": -0.4716,
+          "changePercent": -0.78,
+          "marketValue": 4179.0,
           "costBasis": 3289.79,
-          "gainLoss": 941.01,
-          "gainLossPercent": 28.6
+          "gainLoss": 889.21,
+          "gainLossPercent": 27.03
         },
         {
           "symbol": "TQQQ.TO",
@@ -194,13 +194,13 @@
           "displayName": "BETAPRO 3XNSDQ100 DLY ETF",
           "shares": 25.0,
           "avgCost": 26.35,
-          "currentPrice": 26.13,
-          "change": -0.61,
-          "changePercent": -2.28,
-          "marketValue": 653.25,
+          "currentPrice": 25.2,
+          "change": -0.93,
+          "changePercent": -3.56,
+          "marketValue": 630.0,
           "costBasis": 658.75,
-          "gainLoss": -5.5,
-          "gainLossPercent": -0.83
+          "gainLoss": -28.75,
+          "gainLossPercent": -4.36
         },
         {
           "symbol": "VFV.TO",
@@ -208,13 +208,13 @@
           "displayName": "VANGUARD S&P 500 IDX ETF",
           "shares": 10.0,
           "avgCost": 169.36,
-          "currentPrice": 187.68,
-          "change": -1.1263,
-          "changePercent": -0.6,
-          "marketValue": 1876.8,
+          "currentPrice": 185.65,
+          "change": -2.03,
+          "changePercent": -1.08,
+          "marketValue": 1856.5,
           "costBasis": 1693.6,
-          "gainLoss": 183.2,
-          "gainLossPercent": 10.82
+          "gainLoss": 162.9,
+          "gainLossPercent": 9.62
         },
         {
           "symbol": "XCHP.TO",
@@ -222,13 +222,13 @@
           "displayName": "ISHARES SEMICON INDEX ETF",
           "shares": 40.0,
           "avgCost": 72.6505,
-          "currentPrice": 103.82,
-          "change": -1.3783,
-          "changePercent": -1.31,
-          "marketValue": 4152.8,
+          "currentPrice": 102.38,
+          "change": -1.44,
+          "changePercent": -1.39,
+          "marketValue": 4095.2,
           "costBasis": 2906.02,
-          "gainLoss": 1246.78,
-          "gainLossPercent": 42.9
+          "gainLoss": 1189.18,
+          "gainLossPercent": 40.92
         },
         {
           "symbol": "XEG.TO",
@@ -236,13 +236,13 @@
           "displayName": "ISHARES S&PTSX CAP EN ETF",
           "shares": 70.0,
           "avgCost": 21.6629,
-          "currentPrice": 27.72,
-          "change": -0.2181,
-          "changePercent": -0.78,
-          "marketValue": 1940.4,
+          "currentPrice": 28.06,
+          "change": 0.34,
+          "changePercent": 1.23,
+          "marketValue": 1964.2,
           "costBasis": 1516.4,
-          "gainLoss": 424.0,
-          "gainLossPercent": 27.96
+          "gainLoss": 447.8,
+          "gainLossPercent": 29.53
         },
         {
           "symbol": "XIC.TO",
@@ -250,13 +250,13 @@
           "displayName": "ISHRS CORE S&P/TSX CAPPED",
           "shares": 20.0,
           "avgCost": 51.06,
-          "currentPrice": 56.35,
-          "change": -0.32,
-          "changePercent": -0.56,
-          "marketValue": 1127.0,
+          "currentPrice": 56.27,
+          "change": -0.08,
+          "changePercent": -0.14,
+          "marketValue": 1125.4,
           "costBasis": 1021.2,
-          "gainLoss": 105.8,
-          "gainLossPercent": 10.36
+          "gainLoss": 104.2,
+          "gainLossPercent": 10.2
         },
         {
           "symbol": "XQQ.TO",
@@ -264,13 +264,13 @@
           "displayName": "ISHARES NASDQ 100 IDX ETF",
           "shares": 10.0,
           "avgCost": 55.503,
-          "currentPrice": 66.4,
-          "change": -0.4571,
-          "changePercent": -0.68,
-          "marketValue": 664.0,
+          "currentPrice": 65.59,
+          "change": -0.81,
+          "changePercent": -1.22,
+          "marketValue": 655.9,
           "costBasis": 555.03,
-          "gainLoss": 108.97,
-          "gainLossPercent": 19.63
+          "gainLoss": 100.87,
+          "gainLossPercent": 18.17
         },
         {
           "symbol": "XSP.TO",
@@ -278,13 +278,13 @@
           "displayName": "ISHRS CORE S&P500 HDG ETF",
           "shares": 45.0,
           "avgCost": 66.4476,
-          "currentPrice": 72.82,
-          "change": -0.6511,
-          "changePercent": -0.89,
-          "marketValue": 3276.9,
+          "currentPrice": 72.1,
+          "change": -0.72,
+          "changePercent": -0.99,
+          "marketValue": 3244.5,
           "costBasis": 2990.14,
-          "gainLoss": 286.76,
-          "gainLossPercent": 9.59
+          "gainLoss": 254.36,
+          "gainLossPercent": 8.51
         },
         {
           "symbol": "XWD.TO",
@@ -292,13 +292,13 @@
           "displayName": "ISHARES MSCI WRLD IDX ETF",
           "shares": 15.0,
           "avgCost": 110.25,
-          "currentPrice": 121.82,
-          "change": -0.7616,
-          "changePercent": -0.62,
-          "marketValue": 1827.3,
+          "currentPrice": 121.18,
+          "change": -0.64,
+          "changePercent": -0.53,
+          "marketValue": 1817.7,
           "costBasis": 1653.75,
-          "gainLoss": 173.55,
-          "gainLossPercent": 10.49
+          "gainLoss": 163.95,
+          "gainLossPercent": 9.91
         },
         {
           "symbol": "ZGLD.TO",
@@ -306,13 +306,13 @@
           "displayName": "BMO GOLD BULLION ETF CAD",
           "shares": 35.0,
           "avgCost": 54.6514,
-          "currentPrice": 54.34,
-          "change": -0.34,
-          "changePercent": -0.62,
-          "marketValue": 1901.9,
+          "currentPrice": 55.24,
+          "change": 0.9,
+          "changePercent": 1.66,
+          "marketValue": 1933.4,
           "costBasis": 1912.8,
-          "gainLoss": -10.9,
-          "gainLossPercent": -0.57
+          "gainLoss": 20.6,
+          "gainLossPercent": 1.08
         },
         {
           "symbol": "ZWA.TO",
@@ -320,20 +320,20 @@
           "displayName": "BMO CVRD CALL DJIA HDG C$",
           "shares": 50.0,
           "avgCost": 26.2228,
-          "currentPrice": 26.25,
-          "change": -0.26,
-          "changePercent": -0.98,
-          "marketValue": 1312.5,
+          "currentPrice": 26.12,
+          "change": -0.13,
+          "changePercent": -0.5,
+          "marketValue": 1306.0,
           "costBasis": 1311.14,
-          "gainLoss": 1.36,
-          "gainLossPercent": 0.1
+          "gainLoss": -5.14,
+          "gainLossPercent": -0.39
         }
       ],
       "summary": {
         "totalCost": 27372.94,
-        "totalMarketValue": 30946.54,
-        "totalGainLoss": 3573.6,
-        "totalGainLossPercent": 13.06,
+        "totalMarketValue": 30796.68,
+        "totalGainLoss": 3423.74,
+        "totalGainLossPercent": 12.51,
         "cashBalance": 10158.74
       }
     },
@@ -347,13 +347,13 @@
           "displayName": "APPLE INC CDR C$HDG",
           "shares": 2.0,
           "avgCost": 48.84,
-          "currentPrice": 47.48,
-          "change": -0.52,
-          "changePercent": -1.08,
-          "marketValue": 94.96,
+          "currentPrice": 47.19,
+          "change": -0.29,
+          "changePercent": -0.61,
+          "marketValue": 94.38,
           "costBasis": 97.68,
-          "gainLoss": -2.72,
-          "gainLossPercent": -2.78
+          "gainLoss": -3.3,
+          "gainLossPercent": -3.38
         },
         {
           "symbol": "AMD.TO",
@@ -361,13 +361,13 @@
           "displayName": "ADVANCED MICRO CDR C$HDG",
           "shares": 10.0,
           "avgCost": 14.47,
-          "currentPrice": 12.16,
-          "change": -0.1,
-          "changePercent": -0.82,
-          "marketValue": 121.6,
+          "currentPrice": 11.92,
+          "change": -0.24,
+          "changePercent": -1.97,
+          "marketValue": 119.2,
           "costBasis": 144.7,
-          "gainLoss": -23.1,
-          "gainLossPercent": -15.96
+          "gainLoss": -25.5,
+          "gainLossPercent": -17.62
         },
         {
           "symbol": "ASML.TO",
@@ -375,13 +375,13 @@
           "displayName": "ASML HOLDING NV CDR C$HDG",
           "shares": 2.0,
           "avgCost": 48.25,
-          "currentPrice": 41.83,
-          "change": -0.17,
-          "changePercent": -0.4,
-          "marketValue": 83.66,
+          "currentPrice": 41.15,
+          "change": -0.68,
+          "changePercent": -1.63,
+          "marketValue": 82.3,
           "costBasis": 96.5,
-          "gainLoss": -12.84,
-          "gainLossPercent": -13.31
+          "gainLoss": -14.2,
+          "gainLossPercent": -14.72
         },
         {
           "symbol": "TPE.TO",
@@ -389,13 +389,13 @@
           "displayName": "TD INTL EQTY INDX     ETF",
           "shares": 23.0,
           "avgCost": 26.6696,
-          "currentPrice": 29.96,
-          "change": -0.01,
-          "changePercent": -0.03,
-          "marketValue": 689.08,
+          "currentPrice": 29.61,
+          "change": -0.1507,
+          "changePercent": -0.51,
+          "marketValue": 681.03,
           "costBasis": 613.4,
-          "gainLoss": 75.68,
-          "gainLossPercent": 12.34
+          "gainLoss": 67.63,
+          "gainLossPercent": 11.03
         },
         {
           "symbol": "XCHP.TO",
@@ -403,13 +403,13 @@
           "displayName": "ISHARES SEMICON INDEX ETF",
           "shares": 5.0,
           "avgCost": 124.83,
-          "currentPrice": 103.82,
-          "change": -1.3783,
-          "changePercent": -1.31,
-          "marketValue": 519.1,
+          "currentPrice": 102.38,
+          "change": -1.44,
+          "changePercent": -1.39,
+          "marketValue": 511.9,
           "costBasis": 624.15,
-          "gainLoss": -105.05,
-          "gainLossPercent": -16.83
+          "gainLoss": -112.25,
+          "gainLossPercent": -17.98
         },
         {
           "symbol": "XIC.TO",
@@ -417,13 +417,13 @@
           "displayName": "ISHRS CORE S&P/TSX CAPPED",
           "shares": 24.0,
           "avgCost": 52.0321,
-          "currentPrice": 56.35,
-          "change": -0.32,
-          "changePercent": -0.56,
-          "marketValue": 1352.4,
+          "currentPrice": 56.27,
+          "change": -0.08,
+          "changePercent": -0.14,
+          "marketValue": 1350.48,
           "costBasis": 1248.77,
-          "gainLoss": 103.63,
-          "gainLossPercent": 8.3
+          "gainLoss": 101.71,
+          "gainLossPercent": 8.14
         },
         {
           "symbol": "XSP.TO",
@@ -431,20 +431,20 @@
           "displayName": "ISHRS CORE S&P500 HDG ETF",
           "shares": 10.0,
           "avgCost": 66.237,
-          "currentPrice": 72.82,
-          "change": -0.6511,
-          "changePercent": -0.89,
-          "marketValue": 728.2,
+          "currentPrice": 72.1,
+          "change": -0.72,
+          "changePercent": -0.99,
+          "marketValue": 721.0,
           "costBasis": 662.37,
-          "gainLoss": 65.83,
-          "gainLossPercent": 9.94
+          "gainLoss": 58.63,
+          "gainLossPercent": 8.85
         }
       ],
       "summary": {
         "totalCost": 3487.57,
-        "totalMarketValue": 3589.0,
-        "totalGainLoss": 101.43,
-        "totalGainLossPercent": 2.91,
+        "totalMarketValue": 3560.29,
+        "totalGainLoss": 72.72,
+        "totalGainLossPercent": 2.09,
         "cashBalance": 24.82
       }
     },
@@ -458,13 +458,13 @@
           "displayName": "ISHARES SEMICON INDEX ETF",
           "shares": 10.0,
           "avgCost": 59.609,
-          "currentPrice": 103.82,
-          "change": -1.3783,
-          "changePercent": -1.31,
-          "marketValue": 1038.2,
+          "currentPrice": 102.38,
+          "change": -1.44,
+          "changePercent": -1.39,
+          "marketValue": 1023.8,
           "costBasis": 596.09,
-          "gainLoss": 442.11,
-          "gainLossPercent": 74.17
+          "gainLoss": 427.71,
+          "gainLossPercent": 71.75
         },
         {
           "symbol": "XIC.TO",
@@ -472,13 +472,13 @@
           "displayName": "ISHRS CORE S&P/TSX CAPPED",
           "shares": 25.0,
           "avgCost": 47.8056,
-          "currentPrice": 56.35,
-          "change": -0.32,
-          "changePercent": -0.56,
-          "marketValue": 1408.75,
+          "currentPrice": 56.27,
+          "change": -0.08,
+          "changePercent": -0.14,
+          "marketValue": 1406.75,
           "costBasis": 1195.14,
-          "gainLoss": 213.61,
-          "gainLossPercent": 17.87
+          "gainLoss": 211.61,
+          "gainLossPercent": 17.71
         },
         {
           "symbol": "XSP.TO",
@@ -486,30 +486,30 @@
           "displayName": "ISHRS CORE S&P500 HDG ETF",
           "shares": 20.0,
           "avgCost": 70.0685,
-          "currentPrice": 72.82,
-          "change": -0.6511,
-          "changePercent": -0.89,
-          "marketValue": 1456.4,
+          "currentPrice": 72.1,
+          "change": -0.72,
+          "changePercent": -0.99,
+          "marketValue": 1442.0,
           "costBasis": 1401.37,
-          "gainLoss": 55.03,
-          "gainLossPercent": 3.93
+          "gainLoss": 40.63,
+          "gainLossPercent": 2.9
         }
       ],
       "summary": {
         "totalCost": 3192.6,
-        "totalMarketValue": 3903.35,
-        "totalGainLoss": 710.75,
-        "totalGainLossPercent": 22.26,
+        "totalMarketValue": 3872.55,
+        "totalGainLoss": 679.95,
+        "totalGainLossPercent": 21.3,
         "cashBalance": 117.54
       }
     }
   ],
   "totalSummary": {
     "totalCost": 34053.11,
-    "totalMarketValue": 38438.89,
-    "totalGainLoss": 4385.78,
-    "totalGainLossPercent": 12.88,
+    "totalMarketValue": 38229.52,
+    "totalGainLoss": 4176.41,
+    "totalGainLossPercent": 12.26,
     "totalCash": 10301.1,
-    "totalValue": 48739.99
+    "totalValue": 48530.62
   }
 }
